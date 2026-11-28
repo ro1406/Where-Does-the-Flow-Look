@@ -1,0 +1,7 @@
+{
+ "A": [0.01, 0.1, 1.0],
+ "B": [0.1, 1.0, 10.0],
+ "created": "2026-11-22T19:32:17+04:00",
+ "machine": "RTX5000",
+ "note": "Frozen lambda grids used for the reported 5-fold CV, restored from that run's PREREGISTRATION.md."
+}
