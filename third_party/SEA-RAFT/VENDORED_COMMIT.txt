@@ -1,0 +1,3 @@
+Vendored from https://github.com/princeton-vl/SEA-RAFT
+commit 9137517ba24e628442aec097d3afe71d03503b75 (2026-03-26)
+Unmodified. License: LICENSE (BSD-3-Clause).

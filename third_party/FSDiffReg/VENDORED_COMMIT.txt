@@ -1,0 +1,6 @@
+Vendored from https://github.com/xmed-lab/FSDiffReg (official FSDiffReg, MICCAI 2023)
+commit 1b539704df7badf179685632242899d18836e3fd (2023-08-15)
+Unmodified (img/, toy_sample/, __pycache__ dropped).
+LICENSE: the upstream repository contains NO license file at this commit (README only says it is the official
+implementation and acknowledges DiffuseMorph). Vendored here for non-redistributed academic use on the remote
+machines only; do not republish this folder without checking with the authors.

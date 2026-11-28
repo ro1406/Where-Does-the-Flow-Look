@@ -1,0 +1,6 @@
+Vendored from https://github.com/mathpluscode/FlowReg (official FlowReg, arXiv 2603.01073, Fu et al. 2026)
+commit 286411eae859ac1c5f3c868214a72b1953bec1db (2026-03-08)
+Unmodified (uv.lock, .gitignore dropped). License: LICENSE (MIT).
+NOTE: the URL in the task brief (github.com/IAMLAB-TMU/FlowReg) is a DIFFERENT, older method (FlowReg, Mocanu et al.
+2021, TensorFlow optical-flow registration). The repo above is the one linked from the arXiv 2603.01073 abstract.
+It also contains the authors' reimplementations of CorrMLP and FSDiffReg used for the paper's baselines.

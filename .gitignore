@@ -1,0 +1,4 @@
+*.pyc
+searaft_cache/*
+searaft_out/*
+*.safetensors

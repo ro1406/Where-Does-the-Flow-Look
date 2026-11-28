@@ -1,0 +1,3 @@
+Vendored from https://github.com/MungoMeng/Registration-CorrMLP (official CorrMLP, CVPR 2024)
+commit cc0d85d339bf6c5513e4a9c12a549ed1c25729f3 (2025-02-20)
+Unmodified (Figure/ PDFs/PNGs dropped). License: LICENSE (see file).

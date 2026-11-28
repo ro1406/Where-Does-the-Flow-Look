@@ -1,0 +1,12 @@
+# Install PyTorch FIRST from the CUDA index (see RUN_ON_REMOTE.md), then: pip install -r requirements.txt
+numpy
+scipy
+opencv-python-headless
+nibabel
+matplotlib
+tqdm
+requests
+pytest
+huggingface_hub
+safetensors
+einops
