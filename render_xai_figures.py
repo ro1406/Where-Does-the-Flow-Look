@@ -470,8 +470,10 @@ def fig_slices(st):
         mu = np.nanmean(prof, 0)
         x = np.arange(maxd + 1)
         if m == "Bstar":
-            for ax in axs:
-                ax.plot(x, np.zeros_like(x, dtype=float) + mu, "-", color="0.25", lw=1.4, label="SEA-RAFT (2D: zero by construction)")
+            # panel a: raw change in px, panel b: rescaled by its own distance-0 value like the 3D models
+            for ai, ax in enumerate(axs):
+                y = mu if ai == 0 else mu / max(mu[0], 1e-12)
+                ax.plot(x, y, "-", color="0.25", lw=1.4, label="SEA-RAFT (2D: zero beyond its own slice)")
             continue
         for ai, ax in enumerate(axs):
             y = mu if ai == 0 else mu / max(mu[0], 1e-12)
