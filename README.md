@@ -275,6 +275,25 @@ python run_cv.py --queue improve --cache searaft_cache --out searaft_out/improve
 Output: `improve_summary.md` and `searaft_recipe_suggested.json`. The reported cross-validation uses the **default**
 recipe (grayscale input, default iterations, no test-time optimisation), so nothing needs to be copied over.
 
+### Live demo notebook
+
+[demo.ipynb](demo.ipynb) trains SEA-RAFT variant B for a few minutes, runs inference on selected patients, visualises the
+predictions and explains them (Integrated Gradients, occlusion, correlation lookup, iteration trajectory, uncertainty).
+It needs sections 2 and 3 only.
+
+Before running the notebook, run `python download_weights.py` once (already done if you followed section 2). The notebook
+does **not** download anything itself, and the pretrained weights are not stored in this repository.
+
+```bash
+python download_weights.py
+pip install ipykernel
+```
+
+Open the notebook in VS Code (or Jupyter), select the environment from section 2 as the kernel, and run all cells. Settings
+such as the patients and the number of training steps are in the first code cell. Fully trained results use a variant-B
+checkpoint from `searaft_out/cv_main` or `searaft_out/improve` if present; otherwise the briefly trained model is used.
+Figures are saved to `searaft_out/demo/`.
+
 ## 10. Running long jobs, resuming, troubleshooting
 
 **Resuming.** Re-run the same command: finished stages or jobs are skipped. In the CV queues and the section 5.2
@@ -314,6 +333,7 @@ differences from the reported numbers.
 | `xai.py`, `render_xai_figures.py` | XAI study and its figures |
 | `train_*.py`, `finetune_*.py` | per-method training |
 | `evaluate.py` | scoring (Dice, HD95, folding, runtime) |
+| `demo.ipynb` | live demo: short training, inference, visualisation, XAI |
 | `make_synthetic.py` | synthetic ACDC-like data for tests |
 | `sa/` | library: warping, metrics, data, model adapters, job queue, statistics, XAI |
 | `tests/` | unit tests |
