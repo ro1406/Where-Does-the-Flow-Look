@@ -10,3 +10,4 @@ pytest
 huggingface_hub
 safetensors
 einops
+pandas
